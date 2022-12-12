@@ -146,7 +146,6 @@
 **这个软件怎么报毒啊**
 
 - 本程序完全开源，构建全部由 Github Action 完成，如有问题请自行审查代码
-- 本软件中可能包含的 a.gray.sexpay.m (灰色.性支付) 病毒是一种脑瘤病毒，需要反馈系统厂商去医院挂个脑科解决
 
 **其他问题**
 
@@ -155,8 +154,8 @@
 
 # 截图
 
-![screenshot-01](art/screenshot-01.webp)
-![screenshot-02](art/screenshot-02.webp)
+![screenshot-01](https://github.com/Janet-Baker/EhViewer/art/screenshot-01.webp)
+![screenshot-02](https://github.com/Janet-Baker/EhViewer/art/screenshot-02.webp)
 
 # 感谢
 
