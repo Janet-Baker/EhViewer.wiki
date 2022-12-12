@@ -154,8 +154,8 @@
 
 # 截图
 
-![screenshot-01](https://github.com/Janet-Baker/EhViewer/art/screenshot-01.webp)
-![screenshot-02](https://github.com/Janet-Baker/EhViewer/art/screenshot-02.webp)
+![screenshot-01](/EhViewer-NekoInverter/EhViewer/raw/eh-1.7.28.x/art/screenshot-01.webp)
+![screenshot-02](/EhViewer-NekoInverter/EhViewer/raw/eh-1.7.28.x/art/screenshot-02.webp)
 
 # 感谢
 
