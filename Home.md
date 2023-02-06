@@ -14,4 +14,4 @@
 
 前往 [Github Releases](https://github.com/Janet-Baker/EhViewer/releases) 下载发行版
 
-_等不及了的话，可以自己`git pull`下来，把原版`merge`进来，然后自己编译。反正有告诉你怎么编译，自己编译就是了。_
+_等不及了的话，可以自己`git clone`下来，把原版`merge`进来，然后自己编译。反正有告诉你怎么编译，自己编译就是了。_
