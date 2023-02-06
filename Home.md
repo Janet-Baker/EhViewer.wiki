@@ -12,6 +12,6 @@
 
 最后一个支持到 Android 6 的版本请前往 [v1.7.27-final Github Release](https://github.com/EhViewer-NekoInverter/EhViewer/releases/tag/v1.7.27.final) 下载
 
-推荐前往 [Github Actions](https://github.com/Janet-Baker/EhViewer/actions/workflows/ci.yml) 下载最新 CI 版本，需要登录 Github 账号
+前往 [Github Releases](https://github.com/Janet-Baker/EhViewer/releases) 下载发行版
 
-也可以前往 [Github Releases](https://github.com/Janet-Baker/EhViewer/releases) 下载发行版，无需登录账号，但可能不是最新的
+_等不及了的话，可以自己`git pull`下来，把原版`merge`进来，然后自己编译。反正有告诉你怎么编译，自己编译就是了。_
